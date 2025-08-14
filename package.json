@@ -2,6 +2,7 @@
   "name": "social",
   "version": "1.0.0",
   "description": "It is a Node.js + Express backend setup with MongoDB integration.",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -15,5 +16,8 @@
     "chai"
   ],
   "author": "Himani Srivastava",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
